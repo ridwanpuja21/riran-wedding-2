@@ -1,0 +1,417 @@
+/* --- PENGATURAN UMUM (DARK MODE) --- */
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #121212; /* Hitam pekat untuk dark mode */
+  color: #f8f9fa; /* Teks putih terang */
+  overflow-y: hidden;
+}
+.font-aesthetic {
+  font-family: "Great Vibes", cursive;
+  color: #ffffff; /* Teks aesthetic menjadi putih */
+}
+
+/* Warna Latar & Teks Tambahan */
+.bg-dark-section {
+  background-color: #1a1a1a;
+} /* Hitam yang sedikit lebih terang untuk variasi section */
+.bg-dark-card {
+  background-color: #222222;
+} /* Abu-abu sangat gelap untuk kotak/card */
+.bg-light-card {
+  background-color: #ffffff;
+}
+.text-accent {
+  color: #ffffff;
+}
+.text-dark {
+  color: #1a1a1a;
+}
+.text-light-muted {
+  color: #bbbbbb;
+} /* Teks paragraf agar tidak terlalu putih menyilaukan */
+.section-padding {
+  padding: 80px 0;
+  overflow-x: hidden;
+}
+
+/* Membalikkan warna kaligrafi bismillah dari hitam ke putih
+.logo-bismillah {
+  filter: invert(100%) brightness(200%);
+} */
+
+/* --- HERO SECTION (COVER) --- */
+#hero-cover {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../img/cover-share.jpg") center/cover;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  transition:
+    opacity 1s ease-out,
+    transform 1s ease-out;
+}
+.cover-fade-out {
+  opacity: 0;
+  transform: translateY(-100%);
+  pointer-events: none;
+}
+
+#countdown {
+  margin-top: 180px;
+}
+
+#countdown .box {
+  display: inline-block;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 5px;
+}
+
+#countdown h3 {
+  font-size: 1rem;
+}
+#countdown small {
+  font-size: 0.7rem;
+}
+
+/* Main Content */
+.opening {
+  min-height: 100vh;
+}
+
+/* --- PROFIL MEMPELAI --- */
+.img-oval {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50% / 40%;
+  border: 2px solid #ffffff; /* Border Putih */
+  /* filter: grayscale(100%); Hitam putih */
+}
+
+/* --- LOVE STORY TIMELINE --- */
+.timeline {
+  border-left: 2px solid #ffffff; /* Garis timeline putih */
+  padding-left: 20px;
+  margin-left: 20px;
+  position: relative;
+}
+.timeline-item {
+  margin-bottom: 30px;
+  position: relative;
+}
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 0;
+  width: 10px;
+  height: 10px;
+  background: #ffffff; /* Titik timeline putih */
+  border-radius: 50%;
+}
+
+/* --- GALERI FOTO --- */
+.img-gallery {
+  filter: grayscale(0%);
+  transition: filter 0.4s ease-in-out;
+}
+.img-gallery:hover {
+  filter: grayscale(0%); /* Kembali berwarna jika disorot mouse */
+}
+
+/* --- FORMULIR CUSTOM (DARK MODE) --- */
+.custom-input {
+  background-color: #fafafa !important;
+  color: #1a1a1a !important;
+  border: 1px solid #555555 !important;
+}
+.custom-input::placeholder {
+  color: #1a1a1a !important;
+}
+.custom-input:focus {
+  background-color: #ececec !important;
+  border-color: #1a1a1a !important;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.5) !important;
+}
+
+/* --- FLOATING BUTTONS --- */
+.floating-btn-container {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.floating-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #000000;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.floating-btn:hover {
+  background: #dddddd;
+}
+
+/* Box Ucapan & Button */
+.ucapan-box {
+  max-height: 300px;
+  overflow-y: auto;
+  border-radius: 8px;
+  border: 1px solid #444444;
+  padding: 15px;
+}
+.btn-submit-custom {
+  background-color: #1a1a1a;
+  border: none;
+  transition: background 0.3s;
+  color: floralwhite;
+}
+.btn-submit-custom:hover {
+  background-color: #fafafa;
+  border: 1px solid #1a1a1a;
+  color: #1a1a1a;
+}
+
+.btn-salin {
+  background-color: #fafafa;
+  color: #1a1a1a;
+  border: 1px solid #1a1a1a;
+}
+
+.btn-salin:hover {
+  background-color: #1a1a1a;
+  color: #fafafa;
+}
+
+/* --- ANIMASI IKON MUSIK BERPUTAR --- */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spin-icon {
+  animation: spin 3s linear infinite;
+}
+
+/* --- TOMBOL KEMBALI KE ATAS (SEMBUNYI SAAT DI ATAS) --- */
+#backToTopBtn {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px); /* Efek muncul dari bawah */
+  transition: all 0.4s ease-in-out;
+}
+#backToTopBtn.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* --- TAMPILKAN TOMBOL ARAH LIGHTBOX DI SMARTPHONE --- */
+.gnext,
+.gprev {
+  display: flex !important;
+  background-color: rgba(0, 0, 0, 0.6) !important;
+  border: 2px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 50% !important;
+  width: 45px !important;
+  height: 45px !important;
+}
+.gnext svg,
+.gprev svg {
+  fill: #ffffff !important;
+  width: 20px !important;
+}
+@media (max-width: 768px) {
+  .gprev {
+    left: 10px !important;
+  }
+  .gnext {
+    right: 10px !important;
+  }
+}
+
+/* --- ANIMASI FADE-IN UNTUK MAIN CONTENT --- */
+/* 1. Sembunyikan konten utama sejak awal */
+.main-content {
+  opacity: 0;
+}
+
+/* 2. Buat class khusus (trigger) untuk menjalankan animasi */
+.main-content.mulai-animasi {
+  animation: fadeInAnimation 3s ease-in-out forwards;
+}
+
+@keyframes fadeInAnimation {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- TIMELINE STORY (KISAH CINTA) --- */
+.timeline-container {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 10px 0;
+}
+
+/* Garis vertikal putih memanjang di kiri */
+.timeline-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 20px; /* Jarak garis dari kiri */
+  width: 2px;
+  background-color: #ffffff; /* Warna garis vertikal */
+}
+
+/* Pembungkus setiap cerita */
+.timeline-item {
+  list-style: none !important; /* Mematikan efek bullet list bawaan browser */
+  position: relative;
+  margin-bottom: 30px;
+  padding-left: 55px; /* Memberi ruang agar kotak tidak menabrak garis */
+}
+
+/* Titik lingkaran pada garis */
+.timeline-dot {
+  position: absolute;
+  left: 14px; /* Diposisikan pas di tengah garis vertikal */
+  top: 18px; /* Sejajar dengan panah kotak */
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #212529; /* Warna bagian tengah lingkaran (gelap) */
+  border: 2px solid #ffffff; /* Warna outline lingkaran (putih) */
+  z-index: 2;
+}
+
+/* Kotak abu-abu terang */
+.timeline-content {
+  position: relative;
+  background-color: #e9ecef; /* Warna latar belakang kotak persis gambar */
+  border-radius: 8px;
+  padding: 20px;
+  color: #333333; /* Warna teks secara keseluruhan */
+  text-align: left;
+}
+
+/* Segitiga panah menunjuk ke titik (dibuat dengan CSS murni) */
+.timeline-content::before {
+  content: "";
+  position: absolute;
+  left: -10px; /* Tarik ke luar sebelah kiri kotak */
+  top: 15px; /* Sejajarkan tingginya dengan titik */
+  border-width: 10px 10px 10px 0;
+  border-style: solid;
+  border-color: transparent #e9ecef transparent transparent; /* Warnanya disamakan dengan background kotak */
+}
+
+/* Tipografi di dalam kotak */
+.timeline-date {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #6c757d; /* Warna teks tanggal (abu-abu tua) */
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.timeline-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #212529; /* Warna judul hitam/gelap */
+}
+
+.timeline-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+  color: #495057; /* Warna teks paragraf */
+}
+
+.timeline-item::before,
+.timeline-item::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* --- DARK THEME GIFT CARDS (Sesuai Referensi) --- */
+.gift-card-dark {
+  background-color: #ffffff; /* Warna abu-abu gelap senada dengan tema */
+  border-radius: 20px; /* Sudut membulat */
+  padding: 25px 25px 30px 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4); /* Bayangan agar terlihat timbul */
+  border: 1px solid rgba(255, 255, 255, 0.05); /* Garis outline sangat tipis */
+  transition: transform 0.3s ease;
+}
+
+/* Efek sedikit terangkat saat disentuh/diarahkan mouse */
+.gift-card-dark:hover {
+  transform: translateY(-5px);
+}
+
+/* Posisi logo bank di kanan atas */
+.bank-logo-tr {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  height: 25px; /* Tinggi logo */
+  object-fit: contain;
+}
+
+/* Jarak antar angka rekening agar mirip ATM asli */
+.tracking-wide {
+  letter-spacing: 2px;
+}
+
+/* Desain tombol salin */
+.copy-btn-dark {
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 12px;
+  transition: all 0.3s ease;
+  background-color: #ffffff; /* Warna putih tombol */
+  color: #1a1a1a; /* Warna teks hitam */
+  border: 1px solid #000000;
+}
+
+.copy-btn-dark:hover {
+  background-color: #000000;
+  color: #ffffff;
+}

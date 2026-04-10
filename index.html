@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Undangan Pernikahan | Ridwan & Rani</title>
+    <link rel="icon" type="image/png" href="img/icon-2.png" />
+
+    <meta name="title" content="Undangan Pernikahan - Rani & Ridwan" />
+    <meta
+      name="description"
+      content="Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada hari bahagia kami."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://riran-wedding-2.vercel.app/" />
+    <meta property="og:title" content="Undangan Pernikahan - Rani & Ridwan" />
+    <meta
+      property="og:description"
+      content="Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada hari bahagia kami."
+    />
+    <meta
+      property="og:image"
+      content="https://riran-wedding-2.vercel.app/img/cover-share.jpg"
+    />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta
+      property="twitter:url"
+      content="https://riran-wedding-2.vercel.app/"
+    />
+    <meta
+      property="twitter:title"
+      content="Undangan Pernikahan - Rani & Ridwan"
+    />
+    <meta
+      property="twitter:description"
+      content="Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada hari bahagia kami."
+    />
+    <meta
+      property="twitter:image"
+      content="https://riran-wedding-2.vercel.app/img/cover-share.jpg"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <section id="hero-cover">
+      <h4 data-aos="fade-down">Undangan Pernikahan</h4>
+      <h1
+        class="font-aesthetic display-1 mt-3 mb-3"
+        data-aos="zoom-in"
+        data-aos-delay="200"
+      >
+        Ridwan & Rani
+      </h1>
+      <p class="h5 mb-4" data-aos="fade-up" data-aos-delay="400">24 Mei 2026</p>
+
+      <div id="countdown" data-aos="fade-up" data-aos-delay="600">
+        <div class="box">
+          <h3 id="days">00</h3>
+          <small>Hari</small>
+        </div>
+        <div class="box">
+          <h3 id="hours">00</h3>
+          <small>Jam</small>
+        </div>
+        <div class="box">
+          <h3 id="minutes">00</h3>
+          <small>Menit</small>
+        </div>
+        <div class="box">
+          <h3 id="seconds">00</h3>
+          <small>Detik</small>
+        </div>
+      </div>
+
+      <div class="mt-3" data-aos="fade-up" data-aos-delay="800">
+        <p class="mb-1">Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+        <h4 id="nama-tamu" class="mb-4">[Nama Tamu Undangan]</h4>
+        <button
+          class="btn btn-light btn-lg rounded-pill px-4 text-dark"
+          onclick="bukaUndangan()"
+        >
+          <i class="fa-solid fa-envelope-open-text me-2"></i> Buka Undangan
+        </button>
+      </div>
+    </section>
+
+    <audio id="bgMusic" loop>
+      <source src="audio/bunga-abadi.mp3" type="audio/mpeg" />
+    </audio>
+
+    <main id="main-content" class="main-content">
+      <section
+        class="opening container text-center text-accent section-padding"
+      >
+        <img
+          src="img/flower.png"
+          width="150"
+          class="mb-5 img-fluid logo-bismillah"
+          alt="Bismillah"
+          data-aos="fade-up"
+        />
+        <p
+          class="fst-italic fw-lighter mx-5"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu
+          isteri-isteri dari jenismu sendiri, supaya kamu cenderung dan merasa
+          tenteram kepadanya, dan dijadikan-Nya diantaramu rasa kasih dan
+          sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat
+          tanda-tanda bagi kaum yang berfikir."
+        </p>
+        <p class="fs-6 fw-bold mb-2" data-aos="fade-up" data-aos-delay="400">
+          (QS. Ar-Rum : 21)
+        </p>
+      </section>
+
+      <section class="bg-dark-section section-padding">
+        <div class="container text-center">
+          <div class="text-center mb-4" data-aos="fade-up">
+            <h2 class="font-aesthetic text-light">Sang Mempelai</h2>
+            <div
+              style="
+                width: 50px;
+                height: 2px;
+                background-color: #ffffff;
+                margin: 10px auto;
+              "
+            ></div>
+          </div>
+          <div class="row justify-content-center align-items-center">
+            <div class="col-md-5 mb-5" data-aos="fade-right">
+              <img src="img/rani.jpeg" class="img-oval shadow" alt="Rani" />
+              <h3 class="font-aesthetic mt-4">Rani Meli Anjani</h3>
+              <p class="mb-1 text-light-muted">Putri Ketiga dari</p>
+              <p>Bapak Rahmat & Ibu Ida</p>
+              <a
+                href="https://instagram.com/ranimelianjani_/"
+                target="_blank"
+                class="btn btn-outline-light px-4"
+                ><i class="fa-brands fa-instagram"></i> @ranimelianjani_</a
+              >
+            </div>
+
+            <div
+              class="col-md-2 mb-5 font-aesthetic display-3 text-accent"
+              data-aos="zoom-in"
+            >
+              &
+            </div>
+
+            <div class="col-md-5 mb-5" data-aos="fade-left">
+              <img src="img/ridwan.jpeg" class="img-oval shadow" alt="Ridwan" />
+              <h3 class="font-aesthetic mt-4">Ridwam Puja Permana</h3>
+              <p class="mb-1 text-light-muted">Putra Ketiga dari</p>
+              <p>Bapak Nanan Suhana & Ibu Dewi Arum Herlina</p>
+              <a
+                href="https://instagram.com/ridwan_puja21/"
+                target="_blank"
+                class="btn btn-outline-light px-4"
+                ><i class="fa-brands fa-instagram"></i> @ridwan_puja21</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container text-center section-padding">
+        <div class="text-center mb-4" data-aos="fade-up">
+          <h2 class="font-aesthetic text-light">Rangkaian Acara</h2>
+          <div
+            style="
+              width: 50px;
+              height: 2px;
+              background-color: #ffffff;
+              margin: 10px auto;
+            "
+          ></div>
+        </div>
+        <div class="row justify-content-center px-3">
+          <div class="col-md-5 mb-4" data-aos="fade-up" data-aos-delay="200">
+            <div
+              class="card bg-light-card text-light shadow-lg border-0 h-100 p-4"
+            >
+              <h3 class="font-aesthetic text-dark">Akad Nikah</h3>
+              <hr class="border-dark" />
+              <p class="text-dark">
+                <i class="fa-solid fa-calendar-days text-dark me-2"></i>
+                Minggu, 24 Mei 2026
+              </p>
+              <p class="text-dark">
+                <i class="fa-solid fa-clock text-dark me-2"></i> 08.00 WIB -
+                Selesai
+              </p>
+              <p class="text-dark">
+                <i class="fa-solid fa-location-dot text-dark me-2"></i>
+                Jl. Cimuncang RT 04 RW 13 Kelurahan Manggahang Kec. Baleendah
+              </p>
+              <a
+                href="https://maps.app.goo.gl/4r1hZoYzNYGJDbrR8"
+                target="_blank"
+                class="btn btn-outline-dark btn-sm rounded-pill mt-2"
+                >Lihat Peta</a
+              >
+            </div>
+          </div>
+          <div class="col-md-5 mb-4" data-aos="fade-up" data-aos-delay="400">
+            <div
+              class="card bg-light-card text-dark shadow-lg border-0 h-100 p-4"
+            >
+              <h3 class="font-aesthetic text-dark">Resepsi</h3>
+              <hr class="border-dark" />
+              <p class="text-dark">
+                <i class="fa-solid fa-calendar-days text-dark me-2"></i>
+                Minggu, 24 Mei 2026
+              </p>
+              <p class="text-dark">
+                <i class="fa-solid fa-clock text-dark me-2"></i> 11.00 - Selesai
+              </p>
+              <p class="text-dark">
+                <i class="fa-solid fa-location-dot text-dark me-2"></i>
+                Jl. Cimuncang RT 04 RW 13 Kelurahan Manggahang Kec. Baleendah
+              </p>
+              <a
+                href="https://maps.app.goo.gl/4r1hZoYzNYGJDbrR8"
+                target="_blank"
+                class="btn btn-outline-dark btn-sm rounded-pill mt-2"
+                >Lihat Peta</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-dark-section section-padding">
+        <div class="container">
+          <div class="text-center mb-4" data-aos="fade-up">
+            <h2 class="font-aesthetic text-light">Kisah Kami</h2>
+            <div
+              style="
+                width: 50px;
+                height: 2px;
+                background-color: #ffffff;
+                margin: 10px auto;
+              "
+            ></div>
+            <p class="text-white-50 small mb-4">
+              Perjalanan Singkat Cerita Cinta Kami...
+            </p>
+          </div>
+
+          <div class="timeline-container">
+            <div class="timeline-item" data-aos="fade-up">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content shadow-sm">
+                <span class="timeline-date">Agustus 2019</span>
+                <h3 class="timeline-title">Pertama Bertemu</h3>
+                <p class="timeline-text">
+                  "Di antara riuhnya masa orientasi dan langkah baru sebagai
+                  mahasiswa, semesta mempertemukan dua insan yang sebelumnya tak
+                  saling kenal. Agustus 2019 menjadi saksi, bahwa sebuah tegur
+                  sapa sederhana bisa menjadi awal dari cerita yang luar biasa."
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-up">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content shadow-sm">
+                <span class="timeline-date">September 2019</span>
+                <h3 class="timeline-title">Awal Mula Dekat</h3>
+                <p class="timeline-text">
+                  "Sebulan setelah masa orientasi usai, percakapan kecil pun
+                  berubah menjadi kebiasaan. Dari pesan singkat yang tak pernah
+                  terasa cukup, hingga tawa yang pelan-pelan menghangatkan hati,
+                  tumbuhlah sebuah rasa yang tak lagi bisa disebut biasa."
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-up">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content shadow-sm">
+                <span class="timeline-date">April 2025</span>
+                <h3 class="timeline-title">Pertemuan 2 Keluarga</h3>
+                <p class="timeline-text">
+                  "Waktu enam tahun mengajarkan kami banyak hal tentang sabar
+                  dan setia. Hingga akhirnya dua keluarga besar dipertemukan
+                  untuk menyatukan doa dan harapan. Langkah kami tak lagi
+                  sekadar tentang rasa, melainkan keyakinan untuk berjalan
+                  bersama."
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-up">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content shadow-sm">
+                <span class="timeline-date">24 Mei 2026</span>
+                <h3 class="timeline-title">Hari Bahagia</h3>
+                <p class="timeline-text">
+                  "Pada akhirnya, perjalanan panjang ini membawa kami pada satu
+                  tujuan. Dengan penuh syukur, kami siap mengikat janji suci.
+                  Ini bukanlah akhir dari sebuah kisah, melainkan babak pertama
+                  dari kehidupan baru kami—bersama, selamanya.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container text-center section-padding">
+        <h2 class="font-aesthetic" data-aos="fade-up">Galeri Bahagia</h2>
+        <div
+          class="mb-5"
+          style="
+            width: 50px;
+            height: 2px;
+            background-color: #ffffff;
+            margin: 10px auto;
+          "
+          data-aos="fade-up"
+        ></div>
+        <div class="row g-2">
+          <div class="col-6 col-md-4" data-aos="zoom-in" data-aos-delay="100">
+            <a
+              href="img/gallery/1.jpg"
+              class="glightbox"
+              data-gallery="gallery"
+              data-type="image"
+            >
+              <img
+                src="img/gallery/1.jpg"
+                class="img-fluid img-gallery rounded shadow-sm"
+                alt="Gallery"
+              />
+            </a>
+          </div>
+          <div class="col-6 col-md-4" data-aos="zoom-in" data-aos-delay="200">
+            <a
+              href="img/gallery/2.jpg"
+              class="glightbox"
+              data-gallery="gallery"
+              data-type="image"
+            >
+              <img
+                src="img/gallery/2.jpg"
+                class="img-fluid img-gallery rounded shadow-sm"
+                alt="Gallery"
+              />
+            </a>
+          </div>
+          <div class="col-6 col-md-4" data-aos="zoom-in" data-aos-delay="300">
+            <a
+              href="img/gallery/3.jpg"
+              class="glightbox"
+              data-gallery="gallery"
+              data-type="image"
+            >
+              <img
+                src="img/gallery/3.jpg"
+                class="img-fluid img-gallery rounded shadow-sm"
+                alt="Gallery"
+              />
+            </a>
+          </div>
+          <div class="col-6 col-md-4" data-aos="zoom-in" data-aos-delay="400">
+            <a
+              href="img/gallery/4.jpg"
+              class="glightbox"
+              data-gallery="gallery"
+              data-type="image"
+            >
+              <img
+                src="img/gallery/4.jpg"
+                class="img-fluid img-gallery rounded shadow-sm"
+                alt="Gallery"
+              />
+            </a>
+          </div>
+          <div class="col-6 col-md-4" data-aos="zoom-in" data-aos-delay="500">
+            <a
+              href="img/gallery/5.jpg"
+              class="glightbox"
+              data-gallery="gallery"
+              data-type="image"
+            >
+              <img
+                src="img/gallery/5.jpg"
+                class="img-fluid img-gallery rounded shadow-sm"
+                alt="Gallery"
+              />
+            </a>
+          </div>
+          <div class="col-6 col-md-4" data-aos="zoom-in" data-aos-delay="600">
+            <a
+              href="img/gallery/6.jpg"
+              class="glightbox"
+              data-gallery="gallery"
+              data-type="image"
+            >
+              <img
+                src="img/gallery/6.jpg"
+                class="img-fluid img-gallery rounded shadow-sm"
+                alt="Gallery"
+              />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-dark-section section-padding" id="rsvp">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="text-center mb-4" data-aos="fade-up">
+              <h2 class="font-aesthetic text-light">Reservasi</h2>
+              <div
+                style="
+                  width: 50px;
+                  height: 2px;
+                  background-color: #ffffff;
+                  margin: 10px auto;
+                "
+              ></div>
+              <p class="text-white-50 small mb-4">
+                Mohon konfirmasi kehadiran Bapak/Ibu/Saudara/i melalui formulir
+                di bawah ini.
+              </p>
+            </div>
+            <div class="col-md-8 col-lg-6" data-aos="fade-up">
+              <div
+                class="p-4 rounded-3 shadow-sm mb-5"
+                style="background-color: #e9ecef"
+              >
+                <form id="formRSVP" name="submit-to-google-sheet-rsvp">
+                  <div class="mb-3">
+                    <label class="form-label text-dark small fw-bold"
+                      >Nama Lengkap</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      name="Nama"
+                      placeholder="Tulis nama Anda"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label text-dark small fw-bold"
+                      >Konfirmasi Kehadiran</label
+                    >
+                    <select class="form-select" name="Kehadiran" required>
+                      <option value="" selected disabled>
+                        Pilih status kehadiran...
+                      </option>
+                      <option value="Hadir">Hadir Dong 😁</option>
+                      <option value="Tidak Hadir">
+                        Maaf, Sepertinya Tidak Bisa Datang 😭
+                      </option>
+                    </select>
+                  </div>
+                  <div class="mb-4">
+                    <label class="form-label text-dark small fw-bold"
+                      >Jumlah Orang</label
+                    >
+                    <select class="form-select" name="Jumlah">
+                      <option value="1">1 Orang</option>
+                      <option value="2">2 Orang</option>
+                      <option value="3">3 Orang</option>
+                    </select>
+                  </div>
+                  <button
+                    type="submit"
+                    class="btn btn-dark w-100"
+                    id="btnSubmitRSVP"
+                  >
+                    Kirim Konfirmasi
+                  </button>
+                </form>
+              </div>
+
+              <div class="text-center mb-4" data-aos="fade-up">
+                <h2 class="font-aesthetic text-light">Ucapan & Doa</h2>
+                <div
+                  style="
+                    width: 50px;
+                    height: 2px;
+                    background-color: #ffffff;
+                    margin: 10px auto;
+                  "
+                ></div>
+                <p class="text-white-50 small mb-4">
+                  Tinggalkan pesan dan doa untuk mempelai
+                </p>
+
+                <div class="d-flex justify-content-center gap-3 mb-4">
+                  <button
+                    class="btn btn-light rounded-pill px-3 py-1 shadow-sm d-flex align-items-center gap-2 reaction-btn"
+                    type="button"
+                    data-type="like"
+                  >
+                    <span>💖</span>
+                    <span id="count-like" class="small fw-bold reaction-count"
+                      >...</span
+                    >
+                  </button>
+                  <button
+                    class="btn btn-light rounded-pill px-3 py-1 shadow-sm d-flex align-items-center gap-2 reaction-btn"
+                    type="button"
+                    data-type="celebrate"
+                  >
+                    <span>🎉</span>
+                    <span
+                      id="count-celebrate"
+                      class="small fw-bold reaction-count"
+                      >...</span
+                    >
+                  </button>
+                  <button
+                    class="btn btn-light rounded-pill px-3 py-1 shadow-sm d-flex align-items-center gap-2 reaction-btn"
+                    type="button"
+                    data-type="pray"
+                  >
+                    <span>🙏</span>
+                    <span id="count-pray" class="small fw-bold reaction-count"
+                      >...</span
+                    >
+                  </button>
+                </div>
+              </div>
+
+              <div
+                class="p-4 rounded-3 shadow-sm mb-5"
+                style="background-color: #e9ecef"
+                data-aos="fade-up"
+              >
+                <form id="formUcapan" name="submit-to-google-sheet-ucapan">
+                  <div class="mb-3">
+                    <label class="form-label text-dark small fw-bold"
+                      >Nama Anda</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      name="Nama"
+                      placeholder="Contoh: Budi & Keluarga"
+                      required
+                    />
+                  </div>
+                  <div class="mb-4">
+                    <label class="form-label text-dark small fw-bold"
+                      >Ucapan & Doa</label
+                    >
+                    <textarea
+                      class="form-control"
+                      name="Pesan"
+                      rows="3"
+                      placeholder="Tulis ucapan selamat dan doa..."
+                      required
+                    ></textarea>
+                  </div>
+                  <button
+                    type="submit"
+                    class="btn btn-dark w-100"
+                    id="btnSubmitUcapan"
+                  >
+                    Kirim Ucapan
+                  </button>
+                </form>
+              </div>
+
+              <div
+                class="ucapan-box bg-light-card shadow-lg p-3 rounded-3"
+                id="daftarUcapan"
+                style="max-height: 400px; overflow-y: auto"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container section-padding text-white" id="kado">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-lg-6 text-center" data-aos="fade-up">
+            <div class="text-center mb-4" data-aos="fade-up">
+              <h2 class="font-aesthetic text-light">Kirim Kado</h2>
+              <div
+                style="
+                  width: 50px;
+                  height: 2px;
+                  background-color: #ffffff;
+                  margin: 10px auto;
+                "
+              ></div>
+              <p class="text-white-50 small mb-4">
+                Bagi keluarga dan sahabat yang ingin mengirimkan hadiah, silakan
+                mengirimkannya melalui detail di bawah ini:
+              </p>
+            </div>
+            <div
+              class="gift-card-dark mb-4 text-start position-relative"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/6/68/BANK_BRI_logo.svg"
+                alt="BCA"
+                class="bank-logo-tr"
+                style="filter: brightness(0)"
+              />
+
+              <p class="mb-1 text-dark small">Bank Rakyat Indonesia</p>
+              <h4 class="mb-1 fw-bold tracking-wide text-dark" id="rek-pria">
+                1234 5678 90
+              </h4>
+              <p class="mb-3 text-dark">a.n Ridwan Puja Permana</p>
+
+              <button
+                class="btn btn-light w-100 rounded-pill copy-btn-dark"
+                onclick="copyText('rek-pria', this)"
+              >
+                <i class="fa-regular fa-copy me-2"></i>Salin Rekening
+              </button>
+            </div>
+
+            <div
+              class="gift-card-dark mb-4 text-start position-relative"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <img
+                src="img/bjb.png"
+                alt="Mandiri"
+                class="bank-logo-tr"
+                style="filter: brightness(0)"
+              />
+
+              <p class="mb-1 text-dark small">Bank Jabar Banten</p>
+              <h4 class="mb-1 text-dark fw-bold tracking-wide" id="rek-wanita">
+                0987 6543 21
+              </h4>
+              <p class="mb-3 text-dark">a.n Rani Meli Anjani</p>
+
+              <button
+                class="btn btn-light w-100 rounded-pill copy-btn-dark"
+                onclick="copyText('rek-wanita', this)"
+              >
+                <i class="fa-regular fa-copy me-2"></i>Salin Rekening
+              </button>
+            </div>
+
+            <div
+              class="gift-card-dark mb-4 text-start position-relative"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              <i class="fa-solid fa-box-open bank-logo-tr fs-3 text-dark"></i>
+
+              <p class="mb-1 text-dark small">Kirim Kado Fisik</p>
+              <h5 class="mb-2 fw-bold text-dark">Alamat Rumah</h5>
+              <p class="mb-4 text-dark lh-base" id="alamat-kado">
+                Jl. Cimuncang RT 04 RW 13<br />Kelurahan Manggahang Kec.
+                Baleendah<br />Kab. Bandung, Jawa Barat
+              </p>
+
+              <button
+                class="btn btn-light w-100 rounded-pill copy-btn-dark"
+                onclick="copyText('alamat-kado', this)"
+              >
+                <i class="fa-regular fa-copy me-2"></i>Salin Alamat
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-black text-white text-center py-4">
+      <p class="mb-0 text-light-muted">Merayakan Cinta</p>
+      <h3 class="font-aesthetic mt-2 text-white">Ridwan & Rani ❤️</h3>
+    </footer>
+
+    <div class="floating-btn-container" id="floatingButtons">
+      <button
+        class="floating-btn"
+        id="backToTopBtn"
+        onclick="scrollToTop()"
+        title="Kembali ke atas"
+      >
+        <i class="fa-solid fa-chevron-up"></i>
+      </button>
+      <button
+        class="floating-btn"
+        onclick="toggleMusic()"
+        id="musicBtn"
+        title="Play/Pause Music"
+      >
+        <i class="fa-solid fa-music"></i>
+      </button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
